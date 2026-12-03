@@ -1,0 +1,53 @@
+# Philippe Godfroy — Open-source engineering
+
+Selected contributions by [phlppgdfry](https://github.com/phlppgdfry), with links to the changes, reviews and validation evidence. This portfolio covers Python and TypeScript engineering, AI application contracts, cancellation and security-advisory analysis.
+
+## Accepted contributions
+
+Six merged pull requests across three external repositories, verified through the GitHub API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json).
+
+### Supabase Storage — make file uploads respect cancellation
+
+The file backend accepted an `AbortSignal` without using it. The change passes the signal to the existing staging pipeline and rejects pre-aborted uploads, with focused before/after regressions and native-file integration checks.
+
+The merged PR documents macOS, Linux and PostgreSQL validation. It also records the limits of cancellation and an inconclusive successful-upload performance comparison; no production-speed improvement is claimed.
+
+**Merged:** [supabase/storage#1616](https://github.com/supabase/storage/pull/1616).
+
+### ElevenLabs — offline contract testing for agent tools
+
+A TypeScript teaching example and guide exercise the application boundary receiving tool arguments and returning results. Twenty-nine tests cover argument and response validation, resource authorization, unavailable information, review status and private error redaction, using injected fake backends.
+
+The example runs offline and makes no live SDK/model calls. It demonstrates application contract testing, rather than evaluating model behavior or voice quality.
+
+**Merged:** [elevenlabs/elevenlabs-js#484](https://github.com/elevenlabs/elevenlabs-js/pull/484).
+
+### GitHub Advisory Database — release and advisory analysis
+
+Four accepted contributions improve existing public advisory metadata. These are analysis and metadata corrections; they do not claim discovery of the underlying vulnerabilities or authorship of the original software fixes.
+
+| Advisory | Accepted work | Pull request |
+|---|---|---|
+| Snipe-IT | Compared releases and permission-check commits to correct the fixed release and references. | [#12000](https://github.com/github/advisory-database/pull/12000) |
+| music-metadata APEv2 | Checked published releases against the fix to correct the affected version range. | [#12019](https://github.com/github/advisory-database/pull/12019) |
+| music-metadata ID3v2 | Followed up the release-range analysis and maintainer feedback; the accepted diff removes a redundant version-range field. | [#12020](https://github.com/github/advisory-database/pull/12020) |
+| Seroval | Compared published npm bundles to establish that 1.6.1 remained affected and 1.6.2 contained the fix. | [#12021](https://github.com/github/advisory-database/pull/12021) |
+
+The [public Seroval advisory](https://github.com/advisories/GHSA-p6vx-979v-rg4c) credits `phlppgdfry` as an **analyst**. Its PR includes a human approval and successful checks. See [Evidence and limitations](EVIDENCE.md) for all advisory-credit links.
+
+## Work in review
+
+Pending changes are presented separately from accepted contributions. Follow the linked PRs for live status.
+
+| Project | Proposed change | Recorded status |
+|---|---|---|
+| [Standard Webhooks #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) | One deterministic signature/challenge fixture shared by Python, JavaScript, Rust and Ruby. | Ready for review; 112 cross-language vector checks verified locally. Upstream CI approval and review remain pending. |
+| [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) | Start the default post-mortem debugger in the first exception-group leaf with a traceback, preserving custom-debugger input. | Ready for review. The first full CI run passed with 100% patch coverage; a later run hit an existing test's EOF timeout. Cause remains unproven; a baseline comparison and maintainer rerun request are documented in the PR. |
+
+## Evidence and scope
+
+This portfolio links directly to public upstream changes. Test results are attributed to the PR or recorded investigation that produced them; older broad test suites were not rerun simply to prepare this page. [EVIDENCE.md](EVIDENCE.md) explains the sources and limits.
+
+The portfolio text and some linked contributions were prepared with AI assistance, as disclosed in their respective records. Human review, maintainer acceptance and test outcomes are distinct forms of evidence and are not represented as interchangeable.
+
+This repository contains the portfolio documentation, not the upstream projects or private security reports. It is an own-account repository and does not add an external contributed repository to the contribution count.

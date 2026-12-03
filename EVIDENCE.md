@@ -1,0 +1,59 @@
+# Evidence and limitations
+
+## Merge verification
+
+The merge inventory is a dated snapshot from GitHub's public pull-request API. [contributions.json](contributions.json) records the source URL, exact merge timestamp and merge commit for each accepted contribution. A link to an open PR is not evidence that it has been accepted.
+
+To inspect an individual record with the authenticated GitHub CLI:
+
+```sh
+gh api repos/elevenlabs/elevenlabs-js/pulls/484 \
+  --jq '{html_url,merged,merged_at,merge_commit_sha}'
+```
+
+The public PRs and advisories are the authoritative sources; this portfolio does not replace them.
+
+## Validation evidence
+
+### Supabase Storage
+
+[PR #1616](https://github.com/supabase/storage/pull/1616) describes the failing-before/passing-after cancellation cases, native file experiments and broader macOS, Linux and PostgreSQL checks. Its linked [engineering report](https://github.com/phlppgdfry/storage-engineering-lab/blob/main/reports/completion-2026-10-28.md) records commands and environment details.
+
+Successful-upload performance equivalence was not established. Reduced source bytes in a cancellation workload are not a physical-I/O or production-speed claim. The original validation runs were not repeated during portfolio preparation.
+
+### ElevenLabs JS
+
+[PR #484](https://github.com/elevenlabs/elevenlabs-js/pull/484) records 29 passing Jest cases, a build, focused formatting/linting, a strict TypeScript check and documentation-link checks. The contribution is application-side teaching code in documentation paths, not a change to generated SDK implementation or a live model evaluation.
+
+### Advisory analysis
+
+The accepted changes concern existing public advisories. Release/commit or published-bundle comparisons support their metadata corrections. The vulnerability reporters and original fix authors remain distinct from the advisory analyst.
+
+Public credit records:
+
+- [Snipe-IT — GHSA-fc33-6w3q-538h](https://github.com/advisories/GHSA-fc33-6w3q-538h)
+- [music-metadata APEv2 — GHSA-53v6-4h7p-p4gj](https://github.com/advisories/GHSA-53v6-4h7p-p4gj)
+- [music-metadata ID3v2 — GHSA-jjpr-9cvf-cq55](https://github.com/advisories/GHSA-jjpr-9cvf-cq55)
+- [Seroval — GHSA-p6vx-979v-rg4c](https://github.com/advisories/GHSA-p6vx-979v-rg4c)
+
+For a concrete review record, [Seroval PR #12021](https://github.com/github/advisory-database/pull/12021) contains an APPROVED review by a human and successful checks on the submitted head.
+
+### Pending Standard Webhooks work
+
+[PR #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) documents the shared fixture, independent generator, fixed-clock loaders and local validation. Twenty-eight vectors are checked in each of four languages: 112 vector checks, not 112 separately registered test functions. Rust uses two integration-test loops.
+
+Local checks include Python 3.10–3.15 with 118 tests per version, JavaScript with 89 tests, Rust with 30 unit tests plus two integration-test functions, and Ruby with 91 examples. A Linux Ruby 3.4 build/test run used the repository's original lockfile. Local results are not described as an upstream CI approval or merge.
+
+### Pending pytest work
+
+[PR #15523](https://github.com/pytest-dev/pytest/pull/15523) includes regression tests, an issue-numbered changelog, documentation, authorship and AI attribution. The initial [full test workflow](https://github.com/pytest-dev/pytest/actions/runs/46908139285) passed; Codecov confirmed 100% patch coverage.
+
+A subsequent workflow on the same head failed an existing PDB test after it printed the expected local value and then timed out waiting for EOF. The [follow-up analysis](https://github.com/pytest-dev/pytest/pull/15523#issuecomment-7360127142) records baseline/patched comparisons on macOS and Linux and their limits. These did not reproduce the entire Ubuntu CI workload or prove the root cause. The later failure is not hidden behind the earlier successful run.
+
+## Updating this portfolio
+
+1. Recheck the relevant upstream PR's merge status, commit and review history.
+2. Update the dated JSON snapshot and prose consistently.
+3. Keep pending work visibly pending until a real upstream merge is verified.
+4. Attribute historical test runs to their original source, and preserve material limitations.
+5. Keep private reports, local credentials, browser state and non-public review material out of this repository.

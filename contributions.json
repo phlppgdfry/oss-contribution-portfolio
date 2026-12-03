@@ -1,0 +1,74 @@
+{
+  "account": "phlppgdfry",
+  "verified_at": "2026-12-03T08:24:59.902259+00:00",
+  "verification": "GitHub public pull-request API",
+  "accepted_pull_requests": 6,
+  "unique_external_repositories": 3,
+  "contributions": [
+    {
+      "repository": "github/advisory-database",
+      "pull_request": 12021,
+      "title": "[GHSA-p6vx-979v-rg4c] Seroval: `fromJSON()` Promise thenable assimilation invokes plugin-produced callables (bypass of GHSA-mv8w-475r-vwqw)",
+      "url": "https://github.com/github/advisory-database/pull/12021",
+      "merged_at": "2026-12-01T14:51:31Z",
+      "merge_commit": "c8c1af2ed22aa2fd6aae97fdac76084d7b04f83d"
+    },
+    {
+      "repository": "github/advisory-database",
+      "pull_request": 12020,
+      "title": "[GHSA-jjpr-9cvf-cq55] music-metadata: ID3v2 tag size not validated before allocation, causing memory exhaustion DoS",
+      "url": "https://github.com/github/advisory-database/pull/12020",
+      "merged_at": "2026-12-02T16:17:33Z",
+      "merge_commit": "b481a1ce2e057d79a7be50eb730edbc0794a26e3"
+    },
+    {
+      "repository": "github/advisory-database",
+      "pull_request": 12019,
+      "title": "[GHSA-53v6-4h7p-p4gj] music-metadata: Uncontrolled memory allocation in APEv2 parser",
+      "url": "https://github.com/github/advisory-database/pull/12019",
+      "merged_at": "2026-12-01T14:49:56Z",
+      "merge_commit": "618bdd08fb640916f92ac1678834093ab22a8e5c"
+    },
+    {
+      "repository": "github/advisory-database",
+      "pull_request": 12000,
+      "title": "[GHSA-fc33-6w3q-538h] Snipe-IT has an authorization bypass on print inventory page",
+      "url": "https://github.com/github/advisory-database/pull/12000",
+      "merged_at": "2026-12-01T14:58:47Z",
+      "merge_commit": "bedd4fb7438639c574b38ca0bf80f72b33888019"
+    },
+    {
+      "repository": "elevenlabs/elevenlabs-js",
+      "pull_request": 484,
+      "title": "docs(agents): demonstrate offline application tool contract testing",
+      "url": "https://github.com/elevenlabs/elevenlabs-js/pull/484",
+      "merged_at": "2026-11-18T08:57:26Z",
+      "merge_commit": "4e88c8a250ea5bfc363942e7a8c31a786c18d686"
+    },
+    {
+      "repository": "supabase/storage",
+      "pull_request": 1616,
+      "title": "fix(file): honor upload cancellation signals",
+      "url": "https://github.com/supabase/storage/pull/1616",
+      "merged_at": "2026-11-16T20:35:27Z",
+      "merge_commit": "0b05b851a0db6376c8688e05f89d7e7e3700b0c3"
+    }
+  ],
+  "pending": [
+    {
+      "repository": "standard-webhooks/standard-webhooks",
+      "pull_request": 397,
+      "url": "https://github.com/standard-webhooks/standard-webhooks/pull/397",
+      "status": "in_review",
+      "merged": false
+    },
+    {
+      "repository": "pytest-dev/pytest",
+      "pull_request": 15523,
+      "url": "https://github.com/pytest-dev/pytest/pull/15523",
+      "status": "in_review",
+      "merged": false,
+      "ci_note": "First full run passed; second run failed an existing PDB EOF test. See the upstream follow-up for evidence and limitations."
+    }
+  ]
+}
