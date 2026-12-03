@@ -40,7 +40,7 @@ For a concrete review record, [Seroval PR #12021](https://github.com/github/advi
 
 ### Pending Standard Webhooks work
 
-[PR #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) documents the shared fixture, independent generator, fixed-clock loaders and local validation. Twenty-eight vectors are checked in each of four languages: 112 vector checks, not 112 separately registered test functions. Rust uses two integration-test loops.
+[PR #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) documents the shared fixture, independent generator, fixed-clock loaders and local validation. Twenty-eight vectors are checked in each of five languages: 140 vector checks, not 140 separately registered test functions. Rust uses two integration-test loops.
 
 Local checks include Python 3.10–3.15 with 118 tests per version, JavaScript with 89 tests, Rust with 30 unit tests plus two integration-test functions, and Ruby with 91 examples. A Linux Ruby 3.4 build/test run used the repository's original lockfile. Local results are not described as an upstream CI approval or merge.
 
@@ -65,3 +65,5 @@ A subsequent workflow on the same head failed an existing PDB test after it prin
 ### Supabase savepoint merge (3 December 2026)
 
 [PR #1758](https://github.com/supabase/storage/pull/1758) merged at 11:12:08 UTC, commit `90955b8bc020c46affc11b3c3320dc329442baaf`, as verified through the public PR API. Its test counts and database measurements are attributed to the PR record; they were not rerun to prepare this portfolio. This is a second accepted contribution within the existing Supabase Storage repository and does not increase the unique-repository count.
+
+Maintainer ferhatelmas [approved the savepoint PR](https://github.com/supabase/storage/pull/1758#pullrequestreview-6168527982) and reported adding the missed vector support and moving the export point. Those final maintainer additions are distinct from the original contribution.
