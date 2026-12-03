@@ -41,7 +41,7 @@ Pending changes are presented separately from accepted contributions. Follow the
 
 | Project | Proposed change | Recorded status |
 |---|---|---|
-| [Standard Webhooks #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) | One deterministic signature/challenge fixture shared by Python, JavaScript, Rust and Ruby. | Ready for review; 112 cross-language vector checks verified locally. Upstream CI approval and review remain pending. |
+| [Standard Webhooks #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) | One deterministic signature/challenge fixture shared by Python, JavaScript, Rust, Ruby and Go. | Ready for review; 140 cross-language vector checks verified locally; the Go loader runs on Go 1.25+ while preserving the module’s Go 1.21 minimum. Upstream CI approval and review remain pending. |
 | [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) | Start the default post-mortem debugger in the first exception-group leaf with a traceback, preserving custom-debugger input. | Ready for review. The first full CI run passed with 100% patch coverage; a later run hit an existing test's EOF timeout. Cause remains unproven; a baseline comparison and maintainer rerun request are documented in the PR. |
 
 ## Evidence and scope

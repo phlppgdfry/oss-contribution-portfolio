@@ -57,3 +57,7 @@ A subsequent workflow on the same head failed an existing PDB test after it prin
 3. Keep pending work visibly pending until a real upstream merge is verified.
 4. Attribute historical test runs to their original source, and preserve material limitations.
 5. Keep private reports, local credentials, browser state and non-public review material out of this repository.
+
+### Standard Webhooks: Go extension (3 December 2026)
+
+[Commit b528b90](https://github.com/standard-webhooks/standard-webhooks/pull/397/commits/b528b90) adds Go as the fifth loader for the unchanged 28-case fixture. Go 1.25.0 passed the full suite (49 passing test/subtest events); Go 1.27.4 passed with the race detector, and Go vet passed on 1.25. Go 1.21.0 passed the existing 19 tests, excluding the build-tagged new loader; on current macOS ARM64 this required external linking. The module minimum is unchanged. Wrong-clock and wrong-key fault injections were detected, followed by restored-fixture success. A separate Go 1.25 CI job was added; these local results do not establish Linux hosted-CI success.
