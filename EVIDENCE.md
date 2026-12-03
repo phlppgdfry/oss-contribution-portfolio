@@ -61,3 +61,7 @@ A subsequent workflow on the same head failed an existing PDB test after it prin
 ### Standard Webhooks: Go extension (3 December 2026)
 
 [Commit b528b90](https://github.com/standard-webhooks/standard-webhooks/pull/397/commits/b528b90) adds Go as the fifth loader for the unchanged 28-case fixture. Go 1.25.0 passed the full suite (49 passing test/subtest events); Go 1.27.4 passed with the race detector, and Go vet passed on 1.25. Go 1.21.0 passed the existing 19 tests, excluding the build-tagged new loader; on current macOS ARM64 this required external linking. The module minimum is unchanged. Wrong-clock and wrong-key fault injections were detected, followed by restored-fixture success. A separate Go 1.25 CI job was added; these local results do not establish Linux hosted-CI success.
+
+### Supabase savepoint merge (3 December 2026)
+
+[PR #1758](https://github.com/supabase/storage/pull/1758) merged at 11:12:08 UTC, commit `90955b8bc020c46affc11b3c3320dc329442baaf`, as verified through the public PR API. Its test counts and database measurements are attributed to the PR record; they were not rerun to prepare this portfolio. This is a second accepted contribution within the existing Supabase Storage repository and does not increase the unique-repository count.

@@ -1,8 +1,8 @@
 {
   "account": "phlppgdfry",
-  "verified_at": "2026-12-03T08:24:59.902259+00:00",
+  "verified_at": "2026-12-03T18:15:53.704875+00:00",
   "verification": "GitHub public pull-request API",
-  "accepted_pull_requests": 6,
+  "accepted_pull_requests": 7,
   "unique_external_repositories": 3,
   "contributions": [
     {
@@ -36,6 +36,14 @@
       "url": "https://github.com/github/advisory-database/pull/12000",
       "merged_at": "2026-12-01T14:58:47Z",
       "merge_commit": "bedd4fb7438639c574b38ca0bf80f72b33888019"
+    },
+    {
+      "repository": "supabase/storage",
+      "pull_request": 1758,
+      "title": "fix: name savepoints with a per-transaction counter instead of a UUID",
+      "url": "https://github.com/supabase/storage/pull/1758",
+      "merged_at": "2026-12-03T11:12:08Z",
+      "merge_commit": "90955b8bc020c46affc11b3c3320dc329442baaf"
     },
     {
       "repository": "elevenlabs/elevenlabs-js",

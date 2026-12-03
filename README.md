@@ -4,7 +4,7 @@ Selected contributions by [phlppgdfry](https://github.com/phlppgdfry), with link
 
 ## Accepted contributions
 
-Six merged pull requests across three external repositories, verified through the GitHub API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json).
+Seven merged pull requests across three external repositories, verified through the GitHub API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json).
 
 ### Supabase Storage — make file uploads respect cancellation
 
@@ -13,6 +13,12 @@ The file backend accepted an `AbortSignal` without using it. The change passes t
 The merged PR documents macOS, Linux and PostgreSQL validation. It also records the limits of cancellation and an inconclusive successful-upload performance comparison; no production-speed improvement is claimed.
 
 **Merged:** [supabase/storage#1616](https://github.com/supabase/storage/pull/1616).
+
+### Supabase Storage — keep savepoint statistics bounded
+
+UUID-based savepoint names created distinct statement-statistics entries across transactions on PostgreSQL 15 and 16. A per-transaction counter keeps names unique inside each transaction while allowing them to repeat across transactions. The PR records standalone PostgreSQL measurements, 4,442 passing unit tests and clean TypeScript/Biome checks; the integration suite was not run locally for this contribution.
+
+**Merged:** [supabase/storage#1758](https://github.com/supabase/storage/pull/1758).
 
 ### ElevenLabs — offline contract testing for agent tools
 
