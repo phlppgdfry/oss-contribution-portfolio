@@ -67,3 +67,7 @@ A subsequent workflow on the same head failed an existing PDB test after it prin
 [PR #1758](https://github.com/supabase/storage/pull/1758) merged at 11:12:08 UTC, commit `90955b8bc020c46affc11b3c3320dc329442baaf`, as verified through the public PR API. Its test counts and database measurements are attributed to the PR record; they were not rerun to prepare this portfolio. This is a second accepted contribution within the existing Supabase Storage repository and does not increase the unique-repository count.
 
 Maintainer ferhatelmas [approved the savepoint PR](https://github.com/supabase/storage/pull/1758#pullrequestreview-6168527982) and reported adding the missed vector support and moving the export point. Those final maintainer additions are distinct from the original contribution.
+
+### Standard Webhooks: Linux Go validation (4 December 2026)
+
+The unchanged head of [PR #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) also passed the full Go 1.25.0 test executable on Linux x86_64 (49 passing test/subtest events, including all 28 vectors) and the Go 1.21.0 executable (19 existing tests; shared loader excluded). Static Linux binaries were cross-compiled on macOS ARM64 and executed in a network-disabled, read-only Debian Bookworm container under Docker Desktop. The fixture hash was unchanged. These runs do not establish native x86_64 builds, Ubuntu hosted-CI success or Linux race-detector coverage. The results have been added to the upstream PR description and verified by reading it back.
