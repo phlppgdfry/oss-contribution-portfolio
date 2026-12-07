@@ -77,6 +77,27 @@
       "status": "in_review",
       "merged": false,
       "ci_note": "First full run passed; second run failed an existing PDB EOF test. See the upstream follow-up for evidence and limitations."
+    },
+    {
+      "repository": "elevenlabs/elevenlabs-python",
+      "pull_request": 962,
+      "url": "https://github.com/elevenlabs/elevenlabs-python/pull/962",
+      "status": "in_review",
+      "merged": false,
+      "head_commit": "520f41591bd25dcde7c46974ffb172fdbbdc8cc8",
+      "verified_at": "2026-12-07T15:00:51.811286+00:00",
+      "validation_note": "10 local playback tests passed; isolated collection benchmark only. Bugbot succeeded; human review pending."
+    }
+  ],
+  "review_contributions": [
+    {
+      "repository": "agronholm/anyio",
+      "pull_request": 1535,
+      "url": "https://github.com/agronholm/anyio/pull/1535#pullrequestreview-6222529362",
+      "state": "COMMENTED",
+      "reviewed_commit": "c3dff3f69110138bbe1162186700c0c3e3247310",
+      "counted_as_merge": false,
+      "verified_at": "2026-12-07T15:00:51.811286+00:00"
     }
   ]
 }

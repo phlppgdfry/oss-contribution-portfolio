@@ -49,6 +49,11 @@ Pending changes are presented separately from accepted contributions. Follow the
 |---|---|---|
 | [Standard Webhooks #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) | One deterministic signature/challenge fixture shared by Python, JavaScript, Rust, Ruby and Go. | Ready for review; 140 cross-language vector checks verified locally; the Go loader runs on Go 1.25+ while preserving the module’s Go 1.21 minimum. Upstream CI approval and review remain pending. |
 | [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) | Start the default post-mortem debugger in the first exception-group leaf with a traceback, preserving custom-debugger input. | Ready for review. The first full CI run passed with 100% patch coverage; a later run hit an existing test's EOF timeout. Cause remains unproven; a baseline comparison and maintainer rerun request are documented in the PR. |
+| [ElevenLabs Python #962](https://github.com/elevenlabs/elevenlabs-python/pull/962) | Collect streamed audio in a growing buffer instead of copying the accumulated prefix for every chunk. | Ready for review; 10 playback tests passed locally. An isolated 8 MiB collection benchmark measured 1.247 s before and 0.014 s after. This is not an end-to-end playback speed claim. Automated Bugbot check passed; human review remains pending. |
+
+## Independent review contributions
+
+[AnyIO #1535](https://github.com/agronholm/anyio/pull/1535#pullrequestreview-6222529362): independently compared the author's shutdown-error fix against its base using a failing background task, a failing async generator and healthy tests following both. The fix exposes both previously lost errors while the following tests still pass. The existing plugin suite passed on both revisions: 47 tests on base and 48 on the reviewed head. This is a COMMENT review, not authorship of the fix, approval or an accepted contribution in the merge count.
 
 ## Evidence and scope
 

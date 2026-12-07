@@ -50,6 +50,18 @@ Local checks include Python 3.10–3.15 with 118 tests per version, JavaScript w
 
 A subsequent workflow on the same head failed an existing PDB test after it printed the expected local value and then timed out waiting for EOF. The [follow-up analysis](https://github.com/pytest-dev/pytest/pull/15523#issuecomment-7360127142) records baseline/patched comparisons on macOS and Linux and their limits. These did not reproduce the entire Ubuntu CI workload or prove the root cause. The later failure is not hidden behind the earlier successful run.
 
+### Pending ElevenLabs audio-buffer optimization
+
+[PR #962](https://github.com/elevenlabs/elevenlabs-python/pull/962), commit `520f41591bd25dcde7c46974ffb172fdbbdc8cc8`, changes audio collection from repeated immutable-byte concatenation to a growing `bytearray`, converted to `bytes` once at return. Ten playback tests passed locally, including three real subprocess/pipe cases covering empty input, skipped `None` chunks and 4,096 varied chunks. Targeted mypy, Ruff and diff checks passed.
+
+The recorded Python 3.12.13/macOS microbenchmark used 1 KiB chunks, a no-op player and three samples per size. Median collection time for 8 MiB changed from 1.247 s to 0.014 s. It isolates byte accumulation; it does not measure mpv playback, network performance or the ElevenLabs service. The complete returned audio remains in memory, and the final conversion copies the buffer, so no reduction in peak memory is claimed. Bugbot completed successfully on this head; no upstream test-suite result or human approval is inferred from that automated review.
+
+### AnyIO shutdown-error review
+
+The [public COMMENT review](https://github.com/agronholm/anyio/pull/1535#pullrequestreview-6222529362) validates head `c3dff3f69110138bbe1162186700c0c3e3247310` against base `f94ec6b176929a5b3e4e5cc85cc394e62ba5d700` on Python 3.13.17/macOS ARM64. The same four cases pass silently on base; on the proposed fix the two shutdown-error cases fail with the intended exceptions and the two following healthy tests pass. Those two failures are the desired evidence that errors are reported. Import paths were checked against both checkouts. Existing plugin tests passed outside the sandbox: 47 on base, 48 on the reviewed head.
+
+The review does not cover the full suite, other Python versions/platforms or the separate process-pool race handling added by the author. The fix belongs to the original contributor. This review is not counted as a merge or another accepted external repository.
+
 ## Updating this portfolio
 
 1. Recheck the relevant upstream PR's merge status, commit and review history.
