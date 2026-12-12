@@ -4,7 +4,7 @@ Selected contributions by [phlppgdfry](https://github.com/phlppgdfry), with link
 
 ## Accepted contributions
 
-Seven merged pull requests across three external repositories, verified through the GitHub API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json).
+Eight merged pull requests across three external repositories, verified through the GitHub API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json).
 
 ### Supabase Storage — make file uploads respect cancellation
 
@@ -30,7 +30,7 @@ The example runs offline and makes no live SDK/model calls. It demonstrates appl
 
 ### GitHub Advisory Database — release and advisory analysis
 
-Four accepted contributions improve existing public advisory metadata. These are analysis and metadata corrections; they do not claim discovery of the underlying vulnerabilities or authorship of the original software fixes.
+Five accepted contributions improve existing public advisory metadata. These are analysis and metadata corrections; they do not claim discovery of the underlying vulnerabilities or authorship of the original software fixes.
 
 | Advisory | Accepted work | Pull request |
 |---|---|---|
@@ -38,6 +38,7 @@ Four accepted contributions improve existing public advisory metadata. These are
 | music-metadata APEv2 | Checked published releases against the fix to correct the affected version range. | [#12019](https://github.com/github/advisory-database/pull/12019) |
 | music-metadata ID3v2 | Followed up the release-range analysis and maintainer feedback; the accepted diff removes a redundant version-range field. | [#12020](https://github.com/github/advisory-database/pull/12020) |
 | Seroval | Compared published npm bundles to establish that 1.6.1 remained affected and 1.6.2 contained the fix. | [#12021](https://github.com/github/advisory-database/pull/12021) |
+| Ammonia | Cross-checked release lines and RustSec to include vulnerable 3.3.2, 4.1.0 and 4.1.1 in the affected ranges. | [#12207](https://github.com/github/advisory-database/pull/12207) |
 
 The [public Seroval advisory](https://github.com/advisories/GHSA-p6vx-979v-rg4c) credits `phlppgdfry` as an **analyst**. Its PR includes a human approval and successful checks. See [Evidence and limitations](EVIDENCE.md) for all advisory-credit links.
 

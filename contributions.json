@@ -1,10 +1,18 @@
 {
   "account": "phlppgdfry",
-  "verified_at": "2026-12-03T18:15:53.704875+00:00",
+  "verified_at": "2026-12-12T23:18:36.169595+00:00",
   "verification": "GitHub public pull-request API",
-  "accepted_pull_requests": 7,
+  "accepted_pull_requests": 8,
   "unique_external_repositories": 3,
   "contributions": [
+    {
+      "repository": "github/advisory-database",
+      "pull_request": 12207,
+      "title": "[GHSA-m6mh-2hw2-555x] ammonia: affected ranges omit vulnerable 3.3.2, 4.1.0 and 4.1.1",
+      "url": "https://github.com/github/advisory-database/pull/12207",
+      "merged_at": "2026-12-07T17:53:55Z",
+      "merge_commit": "275dbd416d7f6b2afcc6e739f50188c7004b3884"
+    },
     {
       "repository": "github/advisory-database",
       "pull_request": 12021,

@@ -31,6 +31,7 @@ The accepted changes concern existing public advisories. Release/commit or publi
 
 Public credit records:
 
+- [Ammonia — GHSA-m6mh-2hw2-555x](https://github.com/advisories/GHSA-m6mh-2hw2-555x)
 - [Snipe-IT — GHSA-fc33-6w3q-538h](https://github.com/advisories/GHSA-fc33-6w3q-538h)
 - [music-metadata APEv2 — GHSA-53v6-4h7p-p4gj](https://github.com/advisories/GHSA-53v6-4h7p-p4gj)
 - [music-metadata ID3v2 — GHSA-jjpr-9cvf-cq55](https://github.com/advisories/GHSA-jjpr-9cvf-cq55)
@@ -83,3 +84,7 @@ Maintainer ferhatelmas [approved the savepoint PR](https://github.com/supabase/s
 ### Standard Webhooks: Linux Go validation (4 December 2026)
 
 The unchanged head of [PR #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) also passed the full Go 1.25.0 test executable on Linux x86_64 (49 passing test/subtest events, including all 28 vectors) and the Go 1.21.0 executable (19 existing tests; shared loader excluded). Static Linux binaries were cross-compiled on macOS ARM64 and executed in a network-disabled, read-only Debian Bookworm container under Docker Desktop. The fixture hash was unchanged. These runs do not establish native x86_64 builds, Ubuntu hosted-CI success or Linux race-detector coverage. The results have been added to the upstream PR description and verified by reading it back.
+
+### Ammonia affected-range merge (verified 13 December 2026)
+
+[PR #12207](https://github.com/github/advisory-database/pull/12207) merged on 7 December at 17:53:55 UTC, commit `275dbd416d7f6b2afcc6e739f50188c7004b3884`. It corrects the affected ranges for existing vulnerable releases 3.3.2, 4.1.0 and 4.1.1. The [public advisory](https://github.com/advisories/GHSA-m6mh-2hw2-555x) credits `phlppgdfry` as an analyst. This is the fifth accepted advisory-metadata correction, not a claim of discovering the vulnerability or implementing the upstream security fix. It adds one merge within an existing contributed repository; the unique-repository total remains three.
