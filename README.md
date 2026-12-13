@@ -60,6 +60,8 @@ Pending changes are presented separately from accepted contributions. Follow the
 
 This portfolio links directly to public upstream changes. Test results are attributed to the PR or recorded investigation that produced them; older broad test suites were not rerun simply to prepare this page. [EVIDENCE.md](EVIDENCE.md) explains the sources and limits.
 
+The ElevenLabs audio-buffer measurement has a [standalone reproduction script and pinned source commands](benchmarks/stream-audio.md).
+
 The portfolio text and some linked contributions were prepared with AI assistance, as disclosed in their respective records. Human review, maintainer acceptance and test outcomes are distinct forms of evidence and are not represented as interchangeable.
 
 This repository contains the portfolio documentation, not the upstream projects or private security reports. It is an own-account repository and does not add an external contributed repository to the contribution count.
