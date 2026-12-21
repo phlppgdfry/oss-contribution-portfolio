@@ -63,6 +63,8 @@ Pending changes are presented separately from accepted contributions. Follow the
 
 [AnyIO #1535](https://github.com/agronholm/anyio/pull/1535#pullrequestreview-6222529362): independently compared the author's shutdown-error fix against its base using a failing background task, a failing async generator and healthy tests following both. The fix exposes both previously lost errors while the following tests still pass. The existing plugin suite passed on both revisions: 47 tests on base and 48 on the reviewed head. This is a COMMENT review, not authorship of the fix, approval or an accepted contribution in the merge count.
 
+[AnyIO #1568](https://github.com/agronholm/anyio/pull/1568#pullrequestreview-6433568881): independently tested the logging alternative against its own base. Both shutdown errors become visible in the log while all four probes and following healthy tests pass. Existing plugin tests passed: 47 on base, 48 on the proposed head. [Pinned revisions and reproduction probes](reviews/anyio-shutdown-logging.md). This is another COMMENT review of the original contributor's implementation, not a merge or code approval.
+
 ## Evidence and scope
 
 This portfolio links directly to public upstream changes. Test results are attributed to the PR or recorded investigation that produced them; older broad test suites were not rerun simply to prepare this page. [EVIDENCE.md](EVIDENCE.md) explains the sources and limits.

@@ -123,6 +123,16 @@
       "reviewed_commit": "c3dff3f69110138bbe1162186700c0c3e3247310",
       "counted_as_merge": false,
       "verified_at": "2026-12-07T15:00:51.811286+00:00"
+    },
+    {
+      "repository": "agronholm/anyio",
+      "pull_request": 1568,
+      "url": "https://github.com/agronholm/anyio/pull/1568#pullrequestreview-6433568881",
+      "state": "COMMENTED",
+      "reviewed_commit": "75a00b1ef2dfda62d1b1f5599f5a2ab05292f662",
+      "base_commit": "cd66e1acced287597684533bc558d6ee7adf4bd4",
+      "counted_as_merge": false,
+      "reproduction": "reviews/anyio-shutdown-logging.md"
     }
   ]
 }
