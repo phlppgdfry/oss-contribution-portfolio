@@ -4,7 +4,13 @@ Selected contributions by [phlppgdfry](https://github.com/phlppgdfry), with link
 
 ## Accepted contributions
 
-Eight merged pull requests across three external repositories, verified through the GitHub API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json).
+Nine merged pull requests across four external repositories, verified through the GitHub API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json).
+
+### Poetry Core — accept valid reversed marker comparisons
+
+Valid dependency markers such as `"linux" == sys_platform` and `"3.8" < python_version` were rejected. The fix mirrors comparison operators when normalizing operands, preserving the existing containment behavior. The PR records 20 regression cases and a local full-suite result of 2,974 passed and seven skipped; these historical checks were not rerun for this portfolio.
+
+**Merged:** [python-poetry/poetry-core#1006](https://github.com/python-poetry/poetry-core/pull/1006), 20 December 2026.
 
 ### Supabase Storage — make file uploads respect cancellation
 
@@ -48,6 +54,7 @@ Pending changes are presented separately from accepted contributions. Follow the
 
 | Project | Proposed change | Recorded status |
 |---|---|---|
+| [Boltons #907](https://github.com/mahmoud/boltons/pull/907) | Document the LocalTZInfo limitation when daylight-saving transitions repeat a local time. | Open for review; five documentation lines, two local timezone reproductions and an HTML build checked. No runtime change or merge. |
 | [Standard Webhooks #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) | One deterministic signature/challenge fixture shared by Python, JavaScript, Rust, Ruby and Go. | Ready for review; 140 cross-language vector checks verified locally; the Go loader runs on Go 1.25+ while preserving the module’s Go 1.21 minimum. Upstream CI approval and review remain pending. |
 | [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) | Start the default post-mortem debugger in the first exception-group leaf with a traceback, preserving custom-debugger input. | Ready for review. The first full CI run passed with 100% patch coverage; a later run hit an existing test's EOF timeout. Cause remains unproven; a baseline comparison and maintainer rerun request are documented in the PR. |
 | [ElevenLabs Python #962](https://github.com/elevenlabs/elevenlabs-python/pull/962) | Collect streamed audio in a growing buffer instead of copying the accumulated prefix for every chunk. | Ready for review; 10 playback tests passed locally. An isolated 8 MiB collection benchmark measured 1.247 s before and 0.014 s after. This is not an end-to-end playback speed claim. Automated Bugbot check passed; human review remains pending. |

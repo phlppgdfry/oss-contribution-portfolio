@@ -90,3 +90,11 @@ The unchanged head of [PR #397](https://github.com/standard-webhooks/standard-we
 ### Ammonia affected-range merge (verified 13 December 2026)
 
 [PR #12207](https://github.com/github/advisory-database/pull/12207) merged on 7 December at 17:53:55 UTC, commit `275dbd416d7f6b2afcc6e739f50188c7004b3884`. It corrects the affected ranges for existing vulnerable releases 3.3.2, 4.1.0 and 4.1.1. The [public advisory](https://github.com/advisories/GHSA-m6mh-2hw2-555x) credits `phlppgdfry` as an analyst. This is the fifth accepted advisory-metadata correction, not a claim of discovering the vulnerability or implementing the upstream security fix. It adds one merge within an existing contributed repository; the unique-repository total remains three.
+
+### Poetry Core marker merge (verified 21 December 2026)
+
+[PR #1006](https://github.com/python-poetry/poetry-core/pull/1006) merged on 20 December at 10:51:10 UTC, commit `233f32c65f825def07dbe037a952b8ae32b9adae`. GitHub's PR API confirms the merge by maintainer radoering. This is the fourth unique external repository with an accepted contribution and the ninth merge overall. The PR describes 20 regression cases (18 failing on the original source), 2,974 passing full-suite tests, seven skips and clean targeted checks; these are the recorded implementation results, not fresh portfolio test runs.
+
+### Pending Boltons documentation
+
+[PR #907](https://github.com/mahmoud/boltons/pull/907), head `2167cbf5148a9830bd270b7ffb8c97f2b01a9540`, adds five documentation lines without changing executable behavior. Local isolated processes for New York and Lord Howe demonstrate the fold limitation. The HTML build succeeded with pre-existing documentation/configuration warnings. The published patch and description were read back on 20 December. It remains pending and is excluded from accepted totals.
