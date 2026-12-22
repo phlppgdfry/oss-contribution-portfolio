@@ -95,6 +95,8 @@ The unchanged head of [PR #397](https://github.com/standard-webhooks/standard-we
 
 [PR #1006](https://github.com/python-poetry/poetry-core/pull/1006) merged on 20 December at 10:51:10 UTC, commit `233f32c65f825def07dbe037a952b8ae32b9adae`. GitHub's PR API confirms the merge by maintainer radoering. This is the fourth unique external repository with an accepted contribution and the ninth merge overall. The PR describes 20 regression cases (18 failing on the original source), 2,974 passing full-suite tests, seven skips and clean targeted checks; these are the recorded implementation results, not fresh portfolio test runs.
 
+A [fresh focused verification on 22 December](https://github.com/phlppgdfry/python-packaging-differential/tree/efeefe8/verification) checks the eight original differential findings: the published 2.5.0 release rejects all eight, while the exact merge commit parses them and returns all expected booleans. PyPI and GitHub's latest release were still 2.5.0 on that date. These eight checks are separate from the historical 20 regression cases and the full suite above; a merged fix is not described as an already published release.
+
 ### Pending Boltons documentation
 
 [PR #907](https://github.com/mahmoud/boltons/pull/907), head `2167cbf5148a9830bd270b7ffb8c97f2b01a9540`, adds five documentation lines without changing executable behavior. Local isolated processes for New York and Lord Howe demonstrate the fold limitation. The HTML build succeeded with pre-existing documentation/configuration warnings. The published patch and description were read back on 20 December. It remains pending and is excluded from accepted totals.

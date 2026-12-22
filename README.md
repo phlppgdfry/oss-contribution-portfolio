@@ -12,6 +12,8 @@ Valid dependency markers such as `"linux" == sys_platform` and `"3.8" < python_v
 
 **Merged:** [python-poetry/poetry-core#1006](https://github.com/python-poetry/poetry-core/pull/1006), 20 December 2026.
 
+[Fresh release-versus-merge verification](https://github.com/phlppgdfry/python-packaging-differential/tree/efeefe8/verification) confirms the eight original differential findings are fixed on the exact accepted commit. The published 2.5.0 release still rejects them as of 22 December.
+
 ### Supabase Storage — make file uploads respect cancellation
 
 The file backend accepted an `AbortSignal` without using it. The change passes the signal to the existing staging pipeline and rejects pre-aborted uploads, with focused before/after regressions and native-file integration checks.
