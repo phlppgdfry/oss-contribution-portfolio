@@ -108,8 +108,9 @@
       "url": "https://github.com/pytest-dev/pytest/pull/15523",
       "status": "in_review",
       "merged": false,
-      "ci_note": "December 27 review fix published; new hosted checks pending. Local debugger suite: 65 passed, 2 xfailed, 4 xpassed; focused regressions pass on Python 3.10, 3.13 and 3.14; applicable pre-commit hooks pass.",
-      "head_commit": "429c71bb03e7213f41e827a3f337521406821cd1"
+      "ci_note": "December 27 review fix published; all 35 hosted headchecks succeeded. Local debugger suite: 65 passed, 2 xfailed, 4 xpassed; focused regressions pass on Python 3.10, 3.13 and 3.14; applicable pre-commit hooks pass. Maintainer re-review and merge remain pending.",
+      "head_commit": "429c71bb03e7213f41e827a3f337521406821cd1",
+      "head_checks_verified_at": "2026-12-27T12:25:09.046291+00:00"
     },
     {
       "repository": "elevenlabs/elevenlabs-python",
