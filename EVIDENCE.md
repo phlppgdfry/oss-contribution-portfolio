@@ -13,6 +13,8 @@ gh api repos/elevenlabs/elevenlabs-js/pulls/484 \
 
 The public PRs and advisories are the authoritative sources; this portfolio does not replace them.
 
+The 27 December snapshot contains eleven accepted GitHub PRs in five external repositories. Seven accepted GitLab merge requests are verified separately and excluded from those GitHub totals. Each provider's records retain the original merge timestamp, commit and public URL.
+
 ## Validation evidence
 
 ### Supabase Storage
@@ -46,6 +48,8 @@ For a concrete review record, [Seroval PR #12021](https://github.com/github/advi
 Local checks include Python 3.10–3.15 with 118 tests per version, JavaScript with 89 tests, Rust with 30 unit tests plus two integration-test functions, and Ruby with 91 examples. A Linux Ruby 3.4 build/test run used the repository's original lockfile. Local results are not described as an upstream CI approval or merge.
 
 ### Pending pytest work
+
+**Current follow-up, 27 December:** the review-requested safe exception representation is published on the existing PR branch. Two new subprocess regressions fail on the preceding PR head and pass with the fix: a member whose `__str__` raises no longer causes `INTERNALERROR`, and a multiline message keeps the debugger hint on one line. The selected-member behavior and custom-debugger contract are preserved. The local Python 3.13 debugger suite reports 65 passed, 2 xfailed and 4 xpassed; three focused cases pass on Python 3.10, 3.13 and 3.14. Applicable repository pre-commit hooks, including Mypy and Ruff, pass. These focused results are not a full hosted-platform matrix or maintainer approval. Historical CI observations follow.
 
 [PR #15523](https://github.com/pytest-dev/pytest/pull/15523) includes regression tests, an issue-numbered changelog, documentation, authorship and AI attribution. The initial [full test workflow](https://github.com/pytest-dev/pytest/actions/runs/46908139285) passed; Codecov confirmed 100% patch coverage.
 

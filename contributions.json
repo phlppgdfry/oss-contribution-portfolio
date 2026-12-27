@@ -1,10 +1,18 @@
 {
   "account": "phlppgdfry",
-  "verified_at": "2026-12-21T00:41:39.272965+00:00",
+  "verified_at": "2026-12-27T08:04:48.729417+00:00",
   "verification": "GitHub public pull-request API",
-  "accepted_pull_requests": 9,
-  "unique_external_repositories": 4,
+  "accepted_pull_requests": 11,
+  "unique_external_repositories": 5,
   "contributions": [
+    {
+      "repository": "rustsec/advisory-db",
+      "pull_request": 3813,
+      "title": "wasmtime: separate the aliases of RUSTSEC-2022-0096 and RUSTSEC-2022-0101",
+      "url": "https://github.com/rustsec/advisory-db/pull/3813",
+      "merged_at": "2026-12-23T04:40:22Z",
+      "merge_commit": "de89bd4c336129388bc1c5ee5f9dd5fc68866eb6"
+    },
     {
       "repository": "github/advisory-database",
       "pull_request": 12207,
@@ -12,6 +20,14 @@
       "url": "https://github.com/github/advisory-database/pull/12207",
       "merged_at": "2026-12-07T17:53:55Z",
       "merge_commit": "275dbd416d7f6b2afcc6e739f50188c7004b3884"
+    },
+    {
+      "repository": "github/advisory-database",
+      "pull_request": 12166,
+      "title": "[GHSA-vwmf-pq79-vjvx] langflow: affected range omits vulnerable 1.8.4",
+      "url": "https://github.com/github/advisory-database/pull/12166",
+      "merged_at": "2026-12-22T16:27:41Z",
+      "merge_commit": "4d1f02356406ef1d6261870cc0e58e14051237ce"
     },
     {
       "repository": "github/advisory-database",
@@ -92,7 +108,8 @@
       "url": "https://github.com/pytest-dev/pytest/pull/15523",
       "status": "in_review",
       "merged": false,
-      "ci_note": "First full run passed; second run failed an existing PDB EOF test. See the upstream follow-up for evidence and limitations."
+      "ci_note": "December 27 review fix published; new hosted checks pending. Local debugger suite: 65 passed, 2 xfailed, 4 xpassed; focused regressions pass on Python 3.10, 3.13 and 3.14; applicable pre-commit hooks pass.",
+      "head_commit": "429c71bb03e7213f41e827a3f337521406821cd1"
     },
     {
       "repository": "elevenlabs/elevenlabs-python",
@@ -132,7 +149,71 @@
       "reviewed_commit": "75a00b1ef2dfda62d1b1f5599f5a2ab05292f662",
       "base_commit": "cd66e1acced287597684533bc558d6ee7adf4bd4",
       "counted_as_merge": false,
-      "reproduction": "reviews/anyio-shutdown-logging.md"
+      "reproduction": "reviews/anyio-shutdown-logging.md",
+      "current_design_note": "Maintainer rejected logging-only semantics on December 23; the earlier focused validation is not maintainer approval."
     }
-  ]
+  ],
+  "gitlab_contributions": {
+    "verification": "GitLab public merge-request API",
+    "count": 7,
+    "counted_in_github_totals": false,
+    "merge_requests": [
+      {
+        "repository": "gitlab-org/security-products/gemnasium-db",
+        "merge_request": 57687,
+        "title": "fix: correct affected range for CVE-2019-16146 in gophish (v0.8.0 is vulnerable)",
+        "url": "https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57687",
+        "merged_at": "2026-12-24T16:09:45.574Z",
+        "merge_commit": "ba2a65c9b66285f2a732d331627bebb41a877c16"
+      },
+      {
+        "repository": "gitlab-org/security-products/gemnasium-db",
+        "merge_request": 57688,
+        "title": "fix: correct affected range and fixed version for CVE-2020-15119 in auth0-lock",
+        "url": "https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57688",
+        "merged_at": "2026-12-24T16:09:28.079Z",
+        "merge_commit": "c701055ea352c24085e9fb6efe6d22345e4b3ce1"
+      },
+      {
+        "repository": "gitlab-org/security-products/gemnasium-db",
+        "merge_request": 57689,
+        "title": "fix: correct affected range for CVE-2023-33196 in craftcms/cms (4.4.6.1 is vulnerable)",
+        "url": "https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57689",
+        "merged_at": "2026-12-24T16:09:10.805Z",
+        "merge_commit": "4b75f3533fd64ad2ea99da2b11c1b712c17280eb"
+      },
+      {
+        "repository": "gitlab-org/security-products/gemnasium-db",
+        "merge_request": 57690,
+        "title": "fix: correct 3.0.x affected range for CVE-2011-2197 in actionpack and activesupport (3.0.7 is vulnerable)",
+        "url": "https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57690",
+        "merged_at": "2026-12-24T16:08:53.759Z",
+        "merge_commit": "dbda76a4835d06ff610a44bbcf31f57b74620471"
+      },
+      {
+        "repository": "gitlab-org/security-products/gemnasium-db",
+        "merge_request": 57691,
+        "title": "fix: correct affected range for GHSA-c27r-x354-4m68 in xml-crypto (1.5.4 to 1.5.6 are vulnerable)",
+        "url": "https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57691",
+        "merged_at": "2026-12-24T16:08:36.348Z",
+        "merge_commit": "03a1095b7e0b5c0a7b97ec09224468482c04d362"
+      },
+      {
+        "repository": "gitlab-org/security-products/gemnasium-db",
+        "merge_request": 57692,
+        "title": "fix: correct affected range for CVE-2019-11201 in dolibarr (9.0.2 is vulnerable)",
+        "url": "https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57692",
+        "merged_at": "2026-12-24T16:08:18.658Z",
+        "merge_commit": "52f81367705c3e00a105059a5512aefabc6ecbe7"
+      },
+      {
+        "repository": "gitlab-org/security-products/gemnasium-db",
+        "merge_request": 57693,
+        "title": "fix: correct affected range and add fixed version for CVE-2018-17031 in gogs",
+        "url": "https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57693",
+        "merged_at": "2026-12-24T16:08:00.945Z",
+        "merge_commit": "65ec6e925f13db26efae221ec79684af65e5e6fd"
+      }
+    ]
+  }
 }
