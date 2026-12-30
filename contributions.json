@@ -1,10 +1,18 @@
 {
   "account": "phlppgdfry",
-  "verified_at": "2026-12-27T08:04:48.729417+00:00",
+  "verified_at": "2026-12-30T09:35:13.457678+00:00",
   "verification": "GitHub public pull-request API",
-  "accepted_pull_requests": 11,
+  "accepted_pull_requests": 12,
   "unique_external_repositories": 5,
   "contributions": [
+    {
+      "repository": "github/advisory-database",
+      "pull_request": 13188,
+      "title": "[GHSA-x684-96hh-833x] craftcms/cms: affected versions omit 5.5.7",
+      "url": "https://github.com/github/advisory-database/pull/13188",
+      "merged_at": "2026-12-29T23:08:18Z",
+      "merge_commit": "1bdbe67cd838b67a2d773d32760b366f40fa40a0"
+    },
     {
       "repository": "rustsec/advisory-db",
       "pull_request": 3813,
@@ -100,7 +108,9 @@
       "pull_request": 397,
       "url": "https://github.com/standard-webhooks/standard-webhooks/pull/397",
       "status": "in_review",
-      "merged": false
+      "merged": false,
+      "head_commit": "9673ab36416e45313626fe6669ec50c3f3092b81",
+      "validation_note": "Upstream synchronized December 30; workflow conflict cleared. Python 118, JavaScript 97, Ruby 98, Go suite, Rust 30 unit + 2 integration tests passed. GitHub mergeable true; maintainer workflow approval/review and merge remain pending."
     },
     {
       "repository": "pytest-dev/pytest",
@@ -108,9 +118,9 @@
       "url": "https://github.com/pytest-dev/pytest/pull/15523",
       "status": "in_review",
       "merged": false,
-      "ci_note": "December 27 review fix published; all 35 hosted headchecks succeeded. Local debugger suite: 65 passed, 2 xfailed, 4 xpassed; focused regressions pass on Python 3.10, 3.13 and 3.14; applicable pre-commit hooks pass. Maintainer re-review and merge remain pending.",
+      "ci_note": "December 27 review fix published; all 37 hosted headchecks succeeded at the December 30 check. Local debugger suite: 65 passed, 2 xfailed, 4 xpassed; focused regressions pass on Python 3.10, 3.13 and 3.14; applicable pre-commit hooks pass. Maintainer re-review and merge remain pending.",
       "head_commit": "429c71bb03e7213f41e827a3f337521406821cd1",
-      "head_checks_verified_at": "2026-12-27T12:25:09.046291+00:00"
+      "head_checks_verified_at": "2026-12-30T09:30:12.038459+00:00"
     },
     {
       "repository": "elevenlabs/elevenlabs-python",

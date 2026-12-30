@@ -13,7 +13,9 @@ gh api repos/elevenlabs/elevenlabs-js/pulls/484 \
 
 The public PRs and advisories are the authoritative sources; this portfolio does not replace them.
 
-The 27 December snapshot contains eleven accepted GitHub PRs in five external repositories. Seven accepted GitLab merge requests are verified separately and excluded from those GitHub totals. Each provider's records retain the original merge timestamp, commit and public URL.
+The 30 December snapshot contains twelve accepted GitHub PRs in five external repositories. Seven accepted GitLab merge requests are verified separately and excluded from those GitHub totals. Each provider's records retain the original merge timestamp, commit and public URL. Craft CMS advisory PR #13188 merged on 29 December at 23:08:18 UTC, commit `1bdbe67cd838b67a2d773d32760b366f40fa40a0`; this adds an accepted PR inside an already-counted repository.
+
+Standard Webhooks #397 was synchronized with upstream on 30 December, commit `9673ab36416e45313626fe6669ec50c3f3092b81`. The Ruby workflow conflict was resolved while retaining upstream's Ruby matrix. Local Python 118, JavaScript 97, Ruby 98, Go suite and Rust 30 unit + 2 integration tests passed. Workflow YAML parsed and normalized action references matched upstream's actions.lock. GitHub confirmed `mergeable: true`; its blocked status still requires maintainer action. These checks verify existing functional behavior and interoperability, not cryptographic security.
 
 ## Validation evidence
 
