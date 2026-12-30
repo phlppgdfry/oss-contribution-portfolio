@@ -4,7 +4,7 @@ Selected contributions by [phlppgdfry](https://github.com/phlppgdfry), with link
 
 ## Accepted contributions
 
-Eleven merged pull requests across five external GitHub repositories, verified on 27 December 2026 through the public PR API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json). Accepted GitLab work is recorded separately below.
+Twelve merged pull requests across five external GitHub repositories, verified on 30 December 2026 through the public PR API. Exact merge timestamps and commits are recorded in [contributions.json](contributions.json). Accepted GitLab work is recorded separately below.
 
 ### Poetry Core — accept valid reversed marker comparisons
 
@@ -44,7 +44,7 @@ Two Wasmtime advisory records carried each other's CVE/GHSA aliases, causing dow
 
 ### GitHub Advisory Database — release and advisory analysis
 
-Six accepted contributions improve existing public advisory metadata. These are analysis and metadata corrections; they do not claim discovery of the underlying vulnerabilities or authorship of the original software fixes.
+Seven accepted contributions improve existing public advisory metadata. These are analysis and metadata corrections; they do not claim discovery of the underlying vulnerabilities or authorship of the original software fixes.
 
 | Advisory | Accepted work | Pull request |
 |---|---|---|
@@ -54,6 +54,7 @@ Six accepted contributions improve existing public advisory metadata. These are 
 | Seroval | Compared published npm bundles to establish that 1.6.1 remained affected and 1.6.2 contained the fix. | [#12021](https://github.com/github/advisory-database/pull/12021) |
 | Ammonia | Cross-checked release lines and RustSec to include vulnerable 3.3.2, 4.1.0 and 4.1.1 in the affected ranges. | [#12207](https://github.com/github/advisory-database/pull/12207) |
 | Langflow | Corrected the displayed upper bound to include vulnerable 1.8.4, preserving the existing fixed-version boundary. | [#12166](https://github.com/github/advisory-database/pull/12166) |
+| Craft CMS | Corrected the displayed affected range to include 5.5.7, preserving the structured reviewed range and fixed-version boundary. Merged 29 December 2026. | [#13188](https://github.com/github/advisory-database/pull/13188) |
 
 The [public Seroval advisory](https://github.com/advisories/GHSA-p6vx-979v-rg4c) credits `phlppgdfry` as an **analyst**. Its PR includes a human approval and successful checks. See [Evidence and limitations](EVIDENCE.md) for all advisory-credit links.
 
@@ -61,7 +62,7 @@ The [public Seroval advisory](https://github.com/advisories/GHSA-p6vx-979v-rg4c)
 
 Seven metadata corrections in GitLab's Gemnasium database have also merged: [!57687](https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57687), [!57688](https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57688), [!57689](https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57689), [!57690](https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57690), [!57691](https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57691), [!57692](https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57692) and [!57693](https://gitlab.com/gitlab-org/security-products/gemnasium-db/-/merge_requests/57693).
 
-Their merge timestamps and commits were verified through GitLab's API and recorded separately in [contributions.json](contributions.json). They are not included in the eleven GitHub PRs, five GitHub repositories or GitRanks contribution score. These are corrections to already-public advisory metadata, not claims of discovering the underlying vulnerabilities.
+Their merge timestamps and commits were verified through GitLab's API and recorded separately in [contributions.json](contributions.json). They are not included in the twelve GitHub PRs, five GitHub repositories or GitRanks contribution score. These are corrections to already-public advisory metadata, not claims of discovering the underlying vulnerabilities.
 
 ## Work in review
 
@@ -70,8 +71,8 @@ Pending changes are presented separately from accepted contributions. Follow the
 | Project | Proposed change | Recorded status |
 |---|---|---|
 | [Boltons #907](https://github.com/mahmoud/boltons/pull/907) | Document the LocalTZInfo limitation when daylight-saving transitions repeat a local time. | Open for review; five documentation lines, two local timezone reproductions and an HTML build checked. No runtime change or merge. |
-| [Standard Webhooks #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) | One deterministic signature/challenge fixture shared by Python, JavaScript, Rust, Ruby and Go. | Ready for review; 140 cross-language vector checks verified locally; the Go loader runs on Go 1.25+ while preserving the module’s Go 1.21 minimum. Upstream CI approval and review remain pending. |
-| [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) | Start the default post-mortem debugger in the first exception-group leaf with a traceback, preserving custom-debugger input. | Maintainer follow-up published on 27 December: safe exception representation and two subprocess regressions. Local debugger suite: 65 passed, 2 xfailed, 4 xpassed; focused regressions pass on Python 3.10, 3.13 and 3.14. All 35 hosted headchecks are now green; maintainer re-review and merge remain pending. |
+| [Standard Webhooks #397](https://github.com/standard-webhooks/standard-webhooks/pull/397) | One deterministic signature/challenge fixture shared by Python, JavaScript, Rust, Ruby and Go. | Upstream merged into the existing branch on 30 December; Ruby workflow conflict resolved and action references retained from upstream. Local Python 118, JavaScript 97, Ruby 98, Go suite and Rust 30 unit + 2 integration tests pass. GitHub confirms the conflict is cleared; upstream workflow approval/review and merge remain pending. |
+| [pytest #15523](https://github.com/pytest-dev/pytest/pull/15523) | Start the default post-mortem debugger in the first exception-group leaf with a traceback, preserving custom-debugger input. | Maintainer follow-up published on 27 December: safe exception representation and two subprocess regressions. Local debugger suite: 65 passed, 2 xfailed, 4 xpassed; focused regressions pass on Python 3.10, 3.13 and 3.14. All 37 hosted headchecks were green on 30 December; maintainer re-review and merge remain pending. |
 | [ElevenLabs Python #962](https://github.com/elevenlabs/elevenlabs-python/pull/962) | Collect streamed audio in a growing buffer instead of copying the accumulated prefix for every chunk. | Ready for review; 10 playback tests passed locally. An isolated 8 MiB collection benchmark measured 1.247 s before and 0.014 s after. This is not an end-to-end playback speed claim. Automated Bugbot check passed; human review remains pending. |
 
 ## Independent review contributions
